@@ -15,6 +15,7 @@ export default defineConfig({
       entry: resolve(import.meta.dirname, "src/lib/index.ts"),
       name: "ReactAutoplayVideo",
       formats: ["es", "cjs"],
+      cssFileName: "style",
     },
     rollupOptions: {
       // make sure to externalize deps that shouldn't be bundled
