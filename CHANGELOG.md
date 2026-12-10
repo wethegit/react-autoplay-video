@@ -1,5 +1,11 @@
 # @wethegit/react-autoplay-video
 
+## 4.0.0
+
+### Major Changes
+
+- 1508379: Renames stylesheet output filename to style.css, for parity with other @wethegit packages.
+
 ## 3.1.0
 
 ### Minor Changes
